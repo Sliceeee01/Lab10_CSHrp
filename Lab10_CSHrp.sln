@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab10_CSHrp", "Lab10_CSHrp.csproj", "{4DD2D241-470F-4904-A0B0-0A65ECEC45E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Modelss", "..\Modelss\Modelss.csproj", "{479AEF1B-34B2-4527-ACD3-ABFD2377AFE6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DD2D241-470F-4904-A0B0-0A65ECEC45E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DD2D241-470F-4904-A0B0-0A65ECEC45E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DD2D241-470F-4904-A0B0-0A65ECEC45E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DD2D241-470F-4904-A0B0-0A65ECEC45E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{479AEF1B-34B2-4527-ACD3-ABFD2377AFE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{479AEF1B-34B2-4527-ACD3-ABFD2377AFE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{479AEF1B-34B2-4527-ACD3-ABFD2377AFE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{479AEF1B-34B2-4527-ACD3-ABFD2377AFE6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01A97FE0-1AD3-49C4-A809-A38412A2656F}
+	EndGlobalSection
+EndGlobal
